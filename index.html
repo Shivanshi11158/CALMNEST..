@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLAMNEST – Selfcare & Relation Store</title>
+    <meta name="description"
+        content="Premium self-care and relationship essentials designed with love. Explore curated gift boxes, couple hampers, journals, and wellness accessories at CLAMNEST.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ═══════════════ NAVBAR ═══════════════ -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-leaf logo-icon"></i>
+                <span>CLAMNEST</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="Shopping Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="login-btn" id="loginBtn">
+                    <i class="fas fa-user"></i>
+                    <span>Login</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════ HERO SECTION ═══════════════ -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+            <div class="shape shape-5"></div>
+        </div>
+        <div class="hero-content reveal">
+            <span class="hero-tag"><i class="fas fa-heart"></i> Welcome to CLAMNEST</span>
+            <h1>Nurture Yourself.<br>Cherish Your Bonds.</h1>
+            <p class="hero-subtext">Premium self-care and relationship essentials designed with love.</p>
+            <div class="hero-buttons">
+                <a href="#shop" class="btn btn-primary">
+                    <i class="fas fa-shopping-bag"></i> Shop Now
+                </a>
+                <a href="#categories" class="btn btn-secondary">
+                    <i class="fas fa-th-large"></i> Explore Categories
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ CATEGORIES SECTION ═══════════════ -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Our Collections</span>
+                <h2>Explore Categories</h2>
+                <p>Discover curated collections that nurture your mind, body, and relationships.</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card reveal" data-delay="0">
+                    <div class="category-img">
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&h=300&fit=crop"
+                            alt="Self-Care Kits">
+                    </div>
+                    <h3>Self-Care Kits</h3>
+                    <p>Pamper yourself with our curated wellness essentials</p>
+                    <a href="#" class="btn btn-outline">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card reveal" data-delay="100">
+                    <div class="category-img">
+                        <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=400&h=300&fit=crop"
+                            alt="Couple Hampers">
+                    </div>
+                    <h3>Couple Hampers</h3>
+                    <p>Celebrate love with thoughtful couple gift sets</p>
+                    <a href="#" class="btn btn-outline">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card reveal" data-delay="200">
+                    <div class="category-img">
+                        <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=400&h=300&fit=crop"
+                            alt="Journals & Affirmation Cards">
+                    </div>
+                    <h3>Journals & Affirmation Cards</h3>
+                    <p>Capture thoughts and embrace daily positivity</p>
+                    <a href="#" class="btn btn-outline">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card reveal" data-delay="300">
+                    <div class="category-img">
+                        <img src="https://images.unsplash.com/photo-1602928321679-560bb453f190?w=400&h=300&fit=crop"
+                            alt="Aromatherapy">
+                    </div>
+                    <h3>Aromatherapy</h3>
+                    <p>Soothe your senses with calming fragrances</p>
+                    <a href="#" class="btn btn-outline">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card reveal" data-delay="400">
+                    <div class="category-img">
+                        <img src="https://images.unsplash.com/photo-1549465220-1a8b9238f760?w=400&h=300&fit=crop"
+                            alt="Gift Boxes">
+                    </div>
+                    <h3>Gift Boxes</h3>
+                    <p>Premium gift boxes for every special occasion</p>
+                    <a href="#" class="btn btn-outline">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="category-card reveal" data-delay="500">
+                    <div class="category-img">
+                        <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=400&h=300&fit=crop"
+                            alt="Wellness Accessories">
+                    </div>
+                    <h3>Wellness Accessories</h3>
+                    <p>Elevate your everyday self-care routines</p>
+                    <a href="#" class="btn btn-outline">Explore <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ FEATURED PRODUCTS ═══════════════ -->
+    <section class="products" id="shop">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Handpicked For You</span>
+                <h2>Featured Products</h2>
+                <p>Our most loved essentials, designed to bring joy and warmth into your life.</p>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card reveal" data-delay="0">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=400&h=300&fit=crop"
+                            alt="Lavender Bliss Kit">
+                        <button class="wishlist-btn" aria-label="Add to Wishlist"><i class="far fa-heart"></i></button>
+                        <span class="product-badge">Bestseller</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Lavender Bliss Kit</h3>
+                        <p>A calming self-care box with lavender candle, bath salts & journal.</p>
+                        <div class="product-footer">
+                            <span class="price">₹1,499</span>
+                            <button class="add-to-cart-btn" data-product="Lavender Bliss Kit" data-price="1499">
+                                <i class="fas fa-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card reveal" data-delay="100">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=400&h=300&fit=crop"
+                            alt="Together Forever Hamper">
+                        <button class="wishlist-btn" aria-label="Add to Wishlist"><i class="far fa-heart"></i></button>
+                        <span class="product-badge new">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Together Forever Hamper</h3>
+                        <p>Romantic couple hamper with matching mugs, love coupons & chocolate.</p>
+                        <div class="product-footer">
+                            <span class="price">₹2,199</span>
+                            <button class="add-to-cart-btn" data-product="Together Forever Hamper" data-price="2199">
+                                <i class="fas fa-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card reveal" data-delay="200">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=400&h=300&fit=crop"
+                            alt="Gratitude Journal">
+                        <button class="wishlist-btn" aria-label="Add to Wishlist"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Gratitude Journal</h3>
+                        <p>Beautifully designed journal with daily affirmation prompts.</p>
+                        <div class="product-footer">
+                            <span class="price">₹699</span>
+                            <button class="add-to-cart-btn" data-product="Gratitude Journal" data-price="699">
+                                <i class="fas fa-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card reveal" data-delay="300">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1602607688066-d5b72aaaa4b2?w=400&h=300&fit=crop"
+                            alt="Serenity Candle Set">
+                        <button class="wishlist-btn" aria-label="Add to Wishlist"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h3>Serenity Candle Set</h3>
+                        <p>Hand-poured soy candles in calming scents – vanilla, rose & sage.</p>
+                        <div class="product-footer">
+                            <span class="price">₹899</span>
+                            <button class="add-to-cart-btn" data-product="Serenity Candle Set" data-price="899">
+                                <i class="fas fa-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card reveal" data-delay="400">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1549465220-1a8b9238f760?w=400&h=300&fit=crop"
+                            alt="Surprise Gift Box">
+                        <button class="wishlist-btn" aria-label="Add to Wishlist"><i class="far fa-heart"></i></button>
+                        <span class="product-badge">Popular</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Surprise Gift Box</h3>
+                        <p>A mystery box of curated self-care treats – perfect as a gift!</p>
+                        <div class="product-footer">
+                            <span class="price">₹1,799</span>
+                            <button class="add-to-cart-btn" data-product="Surprise Gift Box" data-price="1799">
+                                <i class="fas fa-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card reveal" data-delay="500">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&h=300&fit=crop"
+                            alt="Wellness Essential Kit">
+                        <button class="wishlist-btn" aria-label="Add to Wishlist"><i class="far fa-heart"></i></button>
+                        <span class="product-badge new">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Wellness Essential Kit</h3>
+                        <p>Face roller, essential oils & herbal tea – your daily calm ritual.</p>
+                        <div class="product-footer">
+                            <span class="price">₹1,299</span>
+                            <button class="add-to-cart-btn" data-product="Wellness Essential Kit" data-price="1299">
+                                <i class="fas fa-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ HOW IT WORKS ═══════════════ -->
+    <section class="how-it-works" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Simple & Lovely</span>
+                <h2>How It Works</h2>
+                <p>Three simple steps to bring warmth into your world.</p>
+            </div>
+            <div class="steps-container reveal">
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-hand-pointer"></i>
+                        <span class="step-number">1</span>
+                    </div>
+                    <h3>Choose Your Care</h3>
+                    <p>Browse our curated categories and find what resonates with your soul.</p>
+                </div>
+                <div class="step-connector">
+                    <div class="connector-line"></div>
+                    <i class="fas fa-chevron-right connector-arrow"></i>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-palette"></i>
+                        <span class="step-number">2</span>
+                    </div>
+                    <h3>Personalize Your Box</h3>
+                    <p>Add a personal touch – choose wrapping, notes, and extras.</p>
+                </div>
+                <div class="step-connector">
+                    <div class="connector-line"></div>
+                    <i class="fas fa-chevron-right connector-arrow"></i>
+                </div>
+                <div class="step">
+                    <div class="step-icon">
+                        <i class="fas fa-truck"></i>
+                        <span class="step-number">3</span>
+                    </div>
+                    <h3>Delivered With Love</h3>
+                    <p>We wrap it beautifully and deliver it straight to your doorstep.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Love Letters</span>
+                <h2>What Our Customers Say</h2>
+                <p>Real stories from real hearts – hear from our happy community.</p>
+            </div>
+            <div class="testimonial-slider reveal">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-top">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face"
+                                    alt="Ananya Sharma">
+                            </div>
+                            <div class="testimonial-meta">
+                                <h4>Ananya Sharma</h4>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"CLAMNEST made our anniversary so special. The packaging and
+                            thoughtfulness were beautiful. I've never seen my partner smile so wide!"</p>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-top">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face"
+                                    alt="Rahul Mehra">
+                            </div>
+                            <div class="testimonial-meta">
+                                <h4>Rahul Mehra</h4>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"The Lavender Bliss Kit was exactly what I needed after a stressful
+                            week. Premium quality, soothing scents, and the journal is gorgeous. Highly recommend!"</p>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-top">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face"
+                                    alt="Priya Kapoor">
+                            </div>
+                            <div class="testimonial-meta">
+                                <h4>Priya Kapoor</h4>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"I ordered a Surprise Gift Box for my best friend's birthday. She
+                            absolutely loved it! The attention to detail is incredible. Will definitely order again."
+                        </p>
+                    </div>
+                    <!-- Testimonial 4 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-top">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=face"
+                                    alt="Vikram Singh">
+                            </div>
+                            <div class="testimonial-meta">
+                                <h4>Vikram Singh</h4>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                        class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="testimonial-text">"The couple hamper was a hit! My wife loved the matching mugs and
+                            the love coupon book was such a sweet touch. CLAMNEST truly understands romance."</p>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="testimonial-btn prev-btn" id="prevBtn" aria-label="Previous"><i
+                            class="fas fa-chevron-left"></i></button>
+                    <div class="testimonial-dots" id="testimonialDots"></div>
+                    <button class="testimonial-btn next-btn" id="nextBtn" aria-label="Next"><i
+                            class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ NEWSLETTER CTA ═══════════════ -->
+    <section class="newsletter-cta reveal">
+        <div class="container">
+            <div class="newsletter-box">
+                <div class="newsletter-content">
+                    <i class="fas fa-envelope-open-text newsletter-icon"></i>
+                    <h2>Stay in the Loop</h2>
+                    <p>Subscribe and get 15% off your first order plus exclusive self-care tips.</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="input-group">
+                        <input type="email" placeholder="Enter your email address" required id="newsletterEmail">
+                        <button type="submit" class="btn btn-primary">Subscribe <i
+                                class="fas fa-paper-plane"></i></button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <a href="#" class="footer-logo">
+                        <i class="fas fa-leaf"></i>
+                        <span>CLAMNEST</span>
+                    </a>
+                    <p class="footer-tagline">Nurturing souls, one gift at a time. Premium self-care and relationship
+                        essentials designed with love.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Customer Support</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get In Touch</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-envelope"></i> hello@clamnest.com</li>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-map-marker-alt"></i> New Delhi, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CLAMNEST. All Rights Reserved.</p>
+                <p>Made with <i class="fas fa-heart" style="color: #F8C8DC;"></i> for your well-being.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════ CHATBOT WIDGET ═══════════════ -->
+    <div class="chatbot-widget" id="chatbotWidget">
+        <!-- Floating Chat Button -->
+        <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open Chat">
+            <span class="chatbot-toggle-icon" id="chatbotToggleIcon">
+                <i class="fas fa-comments"></i>
+            </span>
+            <span class="chatbot-pulse"></span>
+        </button>
+
+        <!-- Chat Window -->
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <div class="chatbot-avatar">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div>
+                        <h4>CLAMNEST Assistant</h4>
+                        <span class="chatbot-status"><span class="status-dot"></span> Online</span>
+                    </div>
+                </div>
+                <button class="chatbot-close" id="chatbotClose" aria-label="Close Chat">
+                    <i class="fas fa-xmark"></i>
+                </button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <!-- Messages will be injected here -->
+            </div>
+            <div class="chatbot-suggestions" id="chatbotSuggestions">
+                <button class="suggestion-chip" data-question="What products do you offer?">🛍️ Products</button>
+                <button class="suggestion-chip" data-question="What are your shipping details?">🚚 Shipping</button>
+                <button class="suggestion-chip" data-question="How can I return an order?">↩️ Returns</button>
+                <button class="suggestion-chip" data-question="Do you have any offers?">🎁 Offers</button>
+            </div>
+            <div class="chatbot-input-area">
+                <input type="text" class="chatbot-input" id="chatbotInput" placeholder="Type your message..."
+                    autocomplete="off">
+                <button class="chatbot-send" id="chatbotSend" aria-label="Send Message">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Item added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
